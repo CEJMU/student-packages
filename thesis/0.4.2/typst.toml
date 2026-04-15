@@ -1,0 +1,11 @@
+[package]
+name = "thesis"
+version = "0.4.2"
+entrypoint = "thesis.typ"
+authors = ["Gabriel Rittershofer", "Derek Christ"]
+description = "CE thesis template"
+categories = ["thesis"]
+
+[template]
+path = "template"
+entrypoint = "main.typ"
