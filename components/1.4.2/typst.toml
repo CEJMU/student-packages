@@ -1,0 +1,8 @@
+[package]
+name = "components"
+version = "1.4.2"
+entrypoint = "src/lib.typ"
+authors = ["Derek Christ"]
+license = "MIT"
+description = "Components used by CE group"
+repository = "https://gitlab2.informatik.uni-wuerzburg.de/ce/ci/ce"
