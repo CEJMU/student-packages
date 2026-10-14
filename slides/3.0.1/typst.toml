@@ -1,0 +1,14 @@
+[package]
+name = "slides"
+version = "3.0.1"
+entrypoint = "src/lib.typ"
+authors = ["myzinsky", "derchr"]
+license = "MIT"
+description = "Slide Theme of Computer Engineering"
+repository = "https://gitlab2.informatik.uni-wuerzburg.de/ce/ci/ce"
+keywords = ["slides"]
+categories = ["office"]
+
+[template]
+path = "template"
+entrypoint = "slides.typ"
